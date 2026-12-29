@@ -1,0 +1,26 @@
+DATA
+====
+
+1. oecd-industrial-raw-materials-complete-data_2024.xlsx
+   OECD Inventory of Export Restrictions on Industrial Raw Materials.
+   Export restrictions by country, product and year, from 2009 to 2023.
+   Each row describes one measure applied to one product in one year.
+
+   Variables used:
+   ISO3 country code, Country name          country
+   HS title, HS6-digit-level code           product, six-digit customs code
+   HS8 or HS10-digit-level code             more detailed national code
+   Type of measure                          ban, quota, licence, tax, etc.
+   Year                                     reference year
+   Direction of change                      introduced, increased, eliminated, etc.
+   Date of introduction or change of measure
+   Ending date of measure
+   Is the measure temporary?
+
+2. hs6_products.xlsx
+   Table that links 489 HS6 codes to 65 industrial raw materials, such as
+   copper, lithium or rare-earth elements. A code can be linked to several products.
+
+   Variables:
+   Product                                  raw material
+   HS6                                      six-digit customs code
